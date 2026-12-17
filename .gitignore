@@ -4,3 +4,7 @@ reports/
 __pycache__/
 *.pyc
 .env
+.swarm-cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
